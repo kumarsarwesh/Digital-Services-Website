@@ -1,0 +1,50 @@
+.nav
+{
+    background-color: lightcoral;
+    background: linear-gradient(90deg,rgb(71, 102, 169),rgb(44, 95, 122));
+   
+}
+#navbar
+{
+    position: sticky;
+    top: 0%;
+     color: aliceblue !important;
+}
+.nav-img
+{
+    width: 50px;
+    border-radius: 50%;
+    transition: all 2s;
+}
+
+.nav-img:hover
+{
+    transform: scale(3);
+}
+
+#hero
+{
+    background: linear-gradient(90deg,rgb(71, 102, 169),rgb(44, 95, 122));
+}
+
+.line
+{
+      /* width: 200px; */
+    margin: auto;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.service-img
+{
+    width: 100px;
+}
+
+.socila-icon img{
+        width: 80px;
+}
+
+#footer 
+{
+    background: linear-gradient(90deg, hsla(205, 46%, 30%, 1) 0%, hsla(260, 29%, 36%, 1) 100%);
+    color: whitesmoke;
+}
